@@ -3,7 +3,7 @@ const animeVideos = [
     title: "Kanchigai no Atelier Meister",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/Kanchigai-no-Atelier-Meister.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872806/Kanchigai-no-Atelier-Meister.webp",
 
     episodes: [
       {
@@ -79,7 +79,7 @@ const animeVideos = [
     title: "Mikadono Sanshimai wa Angai, Choroi",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/mikadono.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872799/mikadono.webp",
 
     episodes: [
       {
@@ -155,7 +155,7 @@ const animeVideos = [
     title: "Kenja no Mago",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/kenja-no-mago.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872799/kenja-no-mago.webp",
 
     episodes: [
       {
@@ -231,7 +231,7 @@ const animeVideos = [
     title: "Tsue to Tsurugi no Wistoria s1",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/wistoria-s1.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872800/wistoria-s1.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime4/episode-01.jpg", source: "https://s3.animeverse.id/mp4/series_149151/1080p/ep_71284/_Zen-Kuso_%20Tsue%20to%20Tsurugi%20no%20Wistoria%20-%2001%20_1080p_.mp4" },
@@ -255,7 +255,7 @@ const animeVideos = [
     title: "Tsue to Tsurugi no Wistoria s2",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/wistoria-s2.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872799/wistoria-s2.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime5/episode-01.jpg", source: "https://s3.animeverse.id/ro/e959-1775989221230.mp4" },
@@ -279,7 +279,7 @@ const animeVideos = [
     title: "Alya Sometimes Hides Her Feelings in Russian",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/alya-roshidere.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872803/alya-roshidere.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime6/episode-01.jpg", source: "https://s3.animeverse.id/ngentot/2YAGV77F.mp4" },
@@ -301,7 +301,7 @@ const animeVideos = [
     title: "Kimetsu no Yaiba: Infinity Castel Movie",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/kny-infinity-castle.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872799/kny-infinity-castle.webp",
 
     episodes: [
       { title: "Episode 1(end)", poster: "poster/anime7/episode-01.jpg", source: "https://s3.animeverse.id/ro/c5d3-1768082833559.mp4" },
@@ -316,7 +316,7 @@ const animeVideos = [
     title: "Bocchi The Rock",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/bocchi-the-rock.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872804/bocchi-the-rock.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime8/episode-01.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_BtR--01_720p.mp4" },
@@ -340,7 +340,7 @@ const animeVideos = [
     title: "Saikyou Onmyouji no Isekai Tenseiki",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/saikyou.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872799/saikyou.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime9/episode-01.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_SOIT--01_720p.mp4" },
@@ -364,7 +364,7 @@ const animeVideos = [
     title: "Hitoribocchi no Isekai Kouryaku",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/hitori-bocchi.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872805/hitori-bocchi.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime10/episode-01.jpg", source: "https://s3.animeverse.id/mp4/series_149182/1080p/ep_72268/_Kusonime_%20Hitoribocchi%20no%20Isekai%20Kouryaku%20-%2001%20_1080p_.mp4" },
@@ -388,7 +388,7 @@ const animeVideos = [
     title: "Yuusha Party wo Tsuihou sareta Beast Tamer",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/yuusha-party.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872802/yuusha-party.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime11/episode-01.jpg", source: "https://s3.animeverse.id/ngentot/9dwQQmWN.mp4" },
@@ -412,7 +412,7 @@ const animeVideos = [
     title: "Rokudenashi Majutsu Koushi to Akashic Records",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/akashic-record.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872803/akashic-record.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime12/episode-01.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers_RokuAka--01_720p.mp4" },
@@ -436,7 +436,7 @@ const animeVideos = [
     title: "Kaoru Hana wa Rin to Saku",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/waguri.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872799/waguri.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime13/episode-01.jpg", source: "https://s3.animeverse.id/ro/ebaa-1752461184471.mp4" },
@@ -459,7 +459,7 @@ const animeVideos = [
     title: "I Made Friends with the Second Prettiest Girl in My Class",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/umi-asanagi.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872799/umi-asanagi.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime12/episode-01.jpg", source: "https://s3.animeverse.id/video/2026/07/episode-149791-247b05c15845dc23.mp4" },
@@ -482,7 +482,7 @@ const animeVideos = [
     title: "Yani Neko",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/yani neko.webp",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1795872802/yani_neko.webp",
 
     episodes: [
       { title: "Episode 1", poster: "poster/anime12/episode-01.jpg", source: "https://s3.animeverse.id/video/2026/07/episode-154092-b1db5a675bdfc1d2.mp4" },
