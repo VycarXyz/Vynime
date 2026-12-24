@@ -25,8 +25,8 @@
 
   <title>Vynime — Katalog Anime dan Film</title>
 
-  <link rel="stylesheet" href="anime.css?v=5">
-  <script src="anime.js?v=5" defer></script>
+  <link rel="stylesheet" href="anime.css?v=13">
+  <script src="anime.js?v=13" defer></script>
 
   <script type="application/ld+json">
   {
@@ -39,7 +39,6 @@
 </head>
 <body>
   <div id="spinner"></div>
-    <button id="themebutton" class="brand-mark">ganti tema</button>
   <header class="topbar">
     <button class="icon-button menu-button" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
@@ -55,6 +54,10 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
       </button>
     </form>
+    <button id="themebutton" class="icon-button theme-button" type="button" aria-label="Ganti tema">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.5-.04-1-.12-1.48A7 7 0 0 1 12 3Z"/></svg>
+    </button>
+    <span class="avatar" aria-label="Profil pengguna">V</span>
   </header>
   <aside class="sidebar" id="sidebar" aria-label="Menu utama">
     <a class="side-link" href="index.html"><span class="side-icon">⌂</span>Beranda</a>
@@ -69,12 +72,33 @@
 
   <main class="main-content">
     <section id="galleryView">
+      <section class="hero-banner" id="heroBanner" aria-label="Anime unggulan">
+        <img id="heroPoster" src="" alt="">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <span class="hero-eyebrow">Pilihan untukmu</span>
+          <h1 id="heroTitle"></h1>
+          <p id="heroMeta"></p>
+          <button class="hero-play" id="heroPlay" type="button">
+            <span aria-hidden="true">▶</span> Tonton sekarang
+          </button>
+        </div>
+      </section>
       <nav class="chips" id="categoryNav" aria-label="Kategori video">
         <button class="chip active" type="button" data-category="Anime">Anime</button>
         <button class="chip" type="button" data-category="Film">Film</button>
       </nav>
+      <div class="gallery-heading">
+        <div>
+          <span class="section-kicker">Jelajahi koleksi</span>
+          <h2 id="galleryTitle">Populer Minggu Ini</h2>
+        </div>
+      </div>
       <section class="video-grid" id="videoGrid" aria-label="Pilihan video anime" aria-live="polite">
       </section>
+      <button class="load-more-button" id="loadMoreButton" type="button" hidden>
+        Load More
+      </button>
       <p class="empty-state" id="emptyState" hidden>Belum ada video anime.</p>
     </section>
     <section class="watch-layout" id="watchView" hidden aria-label="Pemutar video">

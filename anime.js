@@ -150,6 +150,52 @@ const animeVideos = [
     ]
   },
 
+                {
+    title: "Kanojo mo Kanojo S1",
+    channel: "Anime",
+    category: "Anime",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1798111923/Kanojo_mo_kanojo_s1.jpg",
+
+    episodes: [
+      { title: "Episode 1", poster: "poster/anime12/episode-01.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--01_720p.mp4" },
+      { title: "Episode 2", poster: "poster/anime12/episode-02.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--02_720p.mp4" },
+      { title: "Episode 3", poster: "poster/anime12/episode-03.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--03_720p.mp4" },
+      { title: "Episode 4", poster: "poster/anime12/episode-04.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--04_720p.mp4" },
+      { title: "Episode 5", poster: "poster/anime12/episode-05.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--05_720p.mp4" },
+      { title: "Episode 6", poster: "poster/anime12/episode-06.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--06_720p.mp4" },
+      { title: "Episode 7", poster: "poster/anime12/episode-07.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--07_720p.mp4" },
+      { title: "Episode 8", poster: "poster/anime12/episode-08.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--08_720p.mp4" },
+      { title: "Episode 9", poster: "poster/anime12/episode-09.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--09_720p.mp4" },
+      { title: "Episode 10", poster: "poster/anime12/episode-10.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--10_720p.mp4" },
+      { title: "Episode 11", poster: "poster/anime12/episode-11.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--11_720p.mp4" },
+      { title: "Episode 12", poster: "poster/anime12/episode-11.jpg", source: "https://s3.animeverse.id/jembut/AnimeLovers.moe_KnK--12_End_720p.mp4" }
+      
+    ]
+  },
+
+
+              {
+    title: "Kanojo mo Kanojo S2",
+    channel: "Anime",
+    category: "Anime",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1798111815/kanojo_mo_kanojo.jpg",
+
+    episodes: [
+      { title: "Episode 1", poster: "poster/anime12/episode-01.jpg", source: "https://s3.animeverse.id/ngentot/aqTULH-animeloversv2netknks2-01480pmp4-8264.mp4.mp4" },
+      { title: "Episode 2", poster: "poster/anime12/episode-02.jpg", source: "https://s3.animeverse.id/ngentot/8KXjhI-animeloversv2netknks2-02480pmp4-6362.mp4.mp4" },
+      { title: "Episode 3", poster: "poster/anime12/episode-03.jpg", source: "https://s3.animeverse.id/ngentot/gtJ2RY-animeloversv2netknks2-03480pmp4-8485.mp4.mp4" },
+      { title: "Episode 4", poster: "poster/anime12/episode-04.jpg", source: "https://s3.animeverse.id/ngentot/CsP2c5-animeloversv2netknks2-04480pmp4-3951.mp4.mp4" },
+      { title: "Episode 5", poster: "poster/anime12/episode-05.jpg", source: "https://s3.animeverse.id/ngentot/qfEYLF-animeloversv2netknks2-05480pmp4-3819.mp4.mp4" },
+      { title: "Episode 6", poster: "poster/anime12/episode-06.jpg", source: "https://s3.animeverse.id/ngentot/yjFsqW-animeloversv2netknks2-06480pmp4-8074.mp4.mp4" },
+      { title: "Episode 7", poster: "poster/anime12/episode-07.jpg", source: "https://s3.animeverse.id/ngentot/yBUO79-animeloversv2netknks2-07480pmp4-3987.mp4.mp4" },
+      { title: "Episode 8", poster: "poster/anime12/episode-08.jpg", source: "https://s3.animeverse.id/ngentot/KVN3bY-animeloversv2netknks2-08480pmp4-8477.mp4.mp4" },
+      { title: "Episode 9", poster: "poster/anime12/episode-09.jpg", source: "https://s3.animeverse.id/ngentot/Tf421i-animeloversv2netknks2-09480pmp4-7460.mp4.mp4" },
+      { title: "Episode 10", poster: "poster/anime12/episode-10.jpg", source: "https://s3.animeverse.id/ngentot/DHQENm-animeloversv2netknks2-10480pmp4-6702.mp4.mp4" },
+      { title: "Episode 11", poster: "poster/anime12/episode-11.jpg", source: "https://s3.animeverse.id/ngentot/VBq6v3-animeloversv2netknks2-11480pmp4-8811.mp4.mp4" },
+      { title: "Episode 12", poster: "poster/anime12/episode-11.jpg", source: "https://s3.animeverse.id/ngentot/GKGMrc-animeloversv2netknks2-12end480pmp4-1360.mp4.mp4" }
+      
+    ]
+  },
 
   {
     title: "Kenja no Mago",
@@ -501,49 +547,47 @@ const animeVideos = [
   },
 
           {
-    title: "",
+    title: "Tensei Kizoku no Isekai Boukenroku",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/.jpg",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1798110334/Tensei_Kizoku.jpg",
 
     episodes: [
-      { title: "Episode 1", poster: "poster/anime12/episode-01.jpg", source: "" },
-      { title: "Episode 2", poster: "poster/anime12/episode-02.jpg", source: "" },
-      { title: "Episode 3", poster: "poster/anime12/episode-03.jpg", source: "" },
-      { title: "Episode 4", poster: "poster/anime12/episode-04.jpg", source: "" },
-      { title: "Episode 5", poster: "poster/anime12/episode-05.jpg", source: "" },
-      { title: "Episode 6", poster: "poster/anime12/episode-06.jpg", source: "" },
-      { title: "Episode 7", poster: "poster/anime12/episode-07.jpg", source: "" },
-      { title: "Episode 8", poster: "poster/anime12/episode-08.jpg", source: "" },
-      { title: "Episode 9", poster: "poster/anime12/episode-09.jpg", source: "" },
-      { title: "Episode 10", poster: "poster/anime12/episode-10.jpg", source: "" },
-      { title: "Episode 11", poster: "poster/anime12/episode-11.jpg", source: "" },
-      { title: "Episode 12", poster: "poster/anime12/episode-11.jpg", source: "" },
-      { title: "Episode 13", poster: "poster/anime12/episode-11.jpg", source: "" }
+      { title: "Episode 1", poster: "poster/anime12/episode-01.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--01_720p.mp4" },
+      { title: "Episode 2", poster: "poster/anime12/episode-02.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--02_720p.mp4" },
+      { title: "Episode 3", poster: "poster/anime12/episode-03.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--03_720p.mp4" },
+      { title: "Episode 4", poster: "poster/anime12/episode-04.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--04_720p.mp4" },
+      { title: "Episode 5", poster: "poster/anime12/episode-05.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--05_720p.mp4" },
+      { title: "Episode 6", poster: "poster/anime12/episode-06.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--06_720p.mp4" },
+      { title: "Episode 7", poster: "poster/anime12/episode-07.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--07_720p.mp4" },
+      { title: "Episode 8", poster: "poster/anime12/episode-08.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--08_720p.mp4" },
+      { title: "Episode 9", poster: "poster/anime12/episode-09.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--09_720p.mp4" },
+      { title: "Episode 10", poster: "poster/anime12/episode-10.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--10_720p.mp4" },
+      { title: "Episode 11", poster: "poster/anime12/episode-11.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--11_720p.mp4" },
+      { title: "Episode 12", poster: "poster/anime12/episode-11.jpg", source: "https://s3.animeverse.id/ngentot/AnimeLovers.net_TKIB--12_End_720p.mp4" }
       
     ]
   },
 
           {
-    title: "",
+    title: "Yosuga no Sora",
     channel: "Anime",
     category: "Anime",
-    poster: "poster/.jpg",
+    poster: "https://res.cloudinary.com/ed9shpwg/image/upload/v1798110958/yosuga_no_sora.jpg",
 
     episodes: [
-      { title: "Episode 1", poster: "poster/anime12/episode-01.jpg", source: "" },
-      { title: "Episode 2", poster: "poster/anime12/episode-02.jpg", source: "" },
-      { title: "Episode 3", poster: "poster/anime12/episode-03.jpg", source: "" },
-      { title: "Episode 4", poster: "poster/anime12/episode-04.jpg", source: "" },
-      { title: "Episode 5", poster: "poster/anime12/episode-05.jpg", source: "" },
-      { title: "Episode 6", poster: "poster/anime12/episode-06.jpg", source: "" },
-      { title: "Episode 7", poster: "poster/anime12/episode-07.jpg", source: "" },
-      { title: "Episode 8", poster: "poster/anime12/episode-08.jpg", source: "" },
-      { title: "Episode 9", poster: "poster/anime12/episode-09.jpg", source: "" },
-      { title: "Episode 10", poster: "poster/anime12/episode-10.jpg", source: "" },
-      { title: "Episode 11", poster: "poster/anime12/episode-11.jpg", source: "" },
-      { title: "Episode 12", poster: "poster/anime12/episode-11.jpg", source: "" },
-      { title: "Episode 13", poster: "poster/anime12/episode-11.jpg", source: "" }
+      { title: "Episode 1", poster: "poster/anime12/episode-01.jpg", source: "https://s3.animeverse.id/ngentot/RwgFc6uQ.mp4" },
+      { title: "Episode 2", poster: "poster/anime12/episode-02.jpg", source: "https://s3.animeverse.id/ngentot/Pg3r58Qo.mp4" },
+      { title: "Episode 3", poster: "poster/anime12/episode-03.jpg", source: "https://s3.animeverse.id/ngentot/nNRTZ39r.mp4" },
+      { title: "Episode 4", poster: "poster/anime12/episode-04.jpg", source: "https://s3.animeverse.id/ngentot/yNPWNCdb.mp4" },
+      { title: "Episode 5", poster: "poster/anime12/episode-05.jpg", source: "https://s3.animeverse.id/ngentot/ucrXamSZ.mp4" },
+      { title: "Episode 6", poster: "poster/anime12/episode-06.jpg", source: "https://s3.animeverse.id/ngentot/jvPSKKUf.mp4" },
+      { title: "Episode 7", poster: "poster/anime12/episode-07.jpg", source: "https://s3.animeverse.id/ngentot/HGpUnbYx.mp4" },
+      { title: "Episode 8", poster: "poster/anime12/episode-08.jpg", source: "https://s3.animeverse.id/ngentot/MjwAovqw.mp4" },
+      { title: "Episode 9", poster: "poster/anime12/episode-09.jpg", source: "https://s3.animeverse.id/ngentot/uVQ4XeFZ.mp4" },
+      { title: "Episode 10", poster: "poster/anime12/episode-10.jpg", source: "https://s3.animeverse.id/ngentot/UzEGuYQy.mp4" },
+      { title: "Episode 11", poster: "poster/anime12/episode-11.jpg", source: "https://s3.animeverse.id/ngentot/PCPQT6mw.mp4" },
+      { title: "Episode 12", poster: "poster/anime12/episode-11.jpg", source: "https://s3.animeverse.id/ngentot/LGgUat89.mp4" }
       
     ]
   },
@@ -732,8 +776,12 @@ const themebutton = document.getElementById("themebutton")
 
 themebutton.addEventListener("click", () => {
   document.body.classList.toggle("light");
-      
+  localStorage.setItem("vynime-theme", document.body.classList.contains("light") ? "light" : "dark");
 });
+
+if (localStorage.getItem("vynime-theme") === "light") {
+  document.body.classList.add("light");
+}
 
 
 let activeCategory = "Anime";
@@ -783,9 +831,74 @@ const markWatched = (anime) => {
 };
 
 const readyVideos = () => animeVideos.filter((anime) => anime.title.trim());
+let heroAnime = null;
+let visibleVideoCount = 16;
+let paginatedInitial = [];
+let paginatedRemaining = [];
+let paginatedLoaded = [];
+let paginatedSourceKey = "";
+
+const shuffleItems = (items) => {
+  const shuffled = [...items];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const randomIndex = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[randomIndex]] = [shuffled[randomIndex], shuffled[index]];
+  }
+  return shuffled;
+};
+
+const resetPagination = (filtered, sourceKey) => {
+  paginatedSourceKey = sourceKey;
+  visibleVideoCount = 16;
+  paginatedInitial = filtered.slice(0, 16);
+  paginatedRemaining = shuffleItems(filtered.slice(16));
+  paginatedLoaded = [];
+};
+
+const getAnimeTransitionName = (anime) =>
+  `anime-${anime.title.toLocaleLowerCase("id").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80)}`;
+const getCardTransitionName = (anime) =>
+  `card-anime-${anime.title.toLocaleLowerCase("id").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80)}`;
+const getHeroTransitionName = (anime) =>
+  `hero-anime-${anime.title.toLocaleLowerCase("id").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80)}`;
+
+const runViewTransition = (updateView) => {
+  if (document.startViewTransition && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const transition = document.startViewTransition(updateView);
+    transition.finished.catch(() => {});
+  } else {
+    updateView();
+  }
+};
+
+const renderHero = (filtered = readyVideos()) => {
+  const hero = document.getElementById("heroBanner");
+  const heroPoster = document.getElementById("heroPoster");
+  const heroTitle = document.getElementById("heroTitle");
+  const heroMeta = document.getElementById("heroMeta");
+  const heroPlay = document.getElementById("heroPlay");
+
+  heroAnime = filtered.find((anime) => anime.poster && anime.episodes.some((episode) => episode.title.trim() && episode.source.trim())) || null;
+  if (!heroAnime || viewingWatched) {
+    hero.hidden = true;
+    return;
+  }
+
+  hero.hidden = false;
+  heroPoster.src = heroAnime.poster;
+  heroPoster.alt = `Poster ${heroAnime.title}`;
+  heroPoster.style.viewTransitionName = getHeroTransitionName(heroAnime);
+  heroTitle.textContent = heroAnime.title;
+  const episodeCount = heroAnime.episodes.filter((episode) => episode.title.trim() && episode.source.trim()).length;
+  heroMeta.textContent = `${heroAnime.category} · ${episodeCount ? `${episodeCount} episode tersedia` : "Film"} · Subtitle Indonesia`;
+  heroPlay.onclick = () => {
+    const episode = heroAnime.episodes.find((item) => item.title.trim() && item.source.trim());
+    if (episode) showVideo(episode, heroAnime);
+  };
+};
 
 document.getElementById("videoGrid").innerHTML = Array.from({ length: 13 }, () => {
-  '<article class="skeleton-card" aria-hidden="true"><div class="skeleton-thumb"></div><div class="skeleton-info"><span class="skeleton-avatar"></span><div class="skeleton-copy"><span class="skeleton-line"></span><span class="skeleton-line short"></span></div></div></article>'
+  return '<article class="skeleton-card" aria-hidden="true"><div class="skeleton-thumb"></div><div class="skeleton-info"><span class="skeleton-avatar"></span><div class="skeleton-copy"><span class="skeleton-line"></span><span class="skeleton-line short"></span></div></div></article>';
 }).join("");
 
 const renderEpisodes = (anime) => {
@@ -812,26 +925,37 @@ const renderEpisodes = (anime) => {
   }));
 };
 
-const showVideo = (episode, anime) => {
+const showVideo = (episode, anime, sourceTransitionName = getCardTransitionName(anime)) => {
   const galleryView = document.getElementById("galleryView");
   const watchView = document.getElementById("watchView");
   const watchVideo = document.getElementById("watchVideo");
   const watchTitle = document.getElementById("watchTitle");
   const watchMeta = document.getElementById("watchMeta");
-  currentAnime = anime;
-  currentEpisode = episode;
-  galleryView.hidden = true;
-  watchView.hidden = false;
-  watchTitle.textContent = `${anime.title} — ${episode.title}`;
-  watchMeta.textContent = `${anime.channel || "Anime"} · ${anime.category}`;
-  watchVideo.pause();
-  watchVideo.src = episode.source;
-  if (anime.poster) watchVideo.poster = anime.poster;
-  else watchVideo.removeAttribute("poster");
-  watchVideo.load();
-  watchVideo.play().catch(() => {});
-  renderEpisodes(anime);
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  const transitionName = sourceTransitionName;
+
+  runViewTransition(() => {
+    currentAnime = anime;
+    currentEpisode = episode;
+    galleryView.hidden = true;
+    watchView.hidden = false;
+    watchView.classList.remove("view-enter");
+    void watchView.offsetWidth;
+    watchView.classList.add("view-enter");
+    watchVideo.style.viewTransitionName = transitionName;
+    watchTitle.textContent = `${anime.title} — ${episode.title}`;
+    watchMeta.textContent = `${anime.channel || "Anime"} · ${anime.category}`;
+    watchVideo.pause();
+    watchVideo.src = episode.source;
+    if (anime.poster) watchVideo.poster = anime.poster;
+    else watchVideo.removeAttribute("poster");
+    watchVideo.load();
+    watchVideo.play().catch(() => {});
+    renderEpisodes(anime);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  window.setTimeout(() => {
+    document.querySelectorAll(".video-card.is-opening").forEach((card) => card.classList.remove("is-opening"));
+  }, 520);
 };
 
 document.getElementById("watchVideo").addEventListener("play", () => {
@@ -848,6 +972,7 @@ const createCard = (anime) => {
 
   const thumbnail = document.createElement("div");
   thumbnail.className = "thumbnail-wrap";
+  thumbnail.style.viewTransitionName = getCardTransitionName(anime);
   const image = document.createElement("img");
   if (anime.poster) image.src = anime.poster;
   else {
@@ -860,6 +985,20 @@ const createCard = (anime) => {
   image.loading = "lazy";
   image.decoding = "async";
   thumbnail.append(image);
+
+  if (hasEpisodes) {
+    const episodeCount = anime.episodes.filter((episode) => episode.title.trim() && episode.source.trim()).length;
+    const badge = document.createElement("span");
+    badge.className = "episode-badge";
+    badge.textContent = anime.category === "Film" ? "MOVIE" : `${episodeCount} EP`;
+    thumbnail.append(badge);
+  }
+
+  const playOverlay = document.createElement("span");
+  playOverlay.className = "card-play";
+  playOverlay.setAttribute("aria-hidden", "true");
+  playOverlay.textContent = "▶";
+  thumbnail.append(playOverlay);
 
   if (viewingWatched) {
     const removeButton = document.createElement("button");
@@ -889,14 +1028,18 @@ const createCard = (anime) => {
   title.textContent = anime.title;
   const meta = document.createElement("p");
   meta.className = "video-meta";
-  meta.textContent = `${anime.channel || "Anime"} · ${anime.category}`;
+  const episodeCount = anime.episodes.filter((episode) => episode.title.trim() && episode.source.trim()).length;
+  meta.textContent = `${anime.category} · ${anime.category === "Film" ? "Full Movie" : `${episodeCount} episode`}`;
   copy.append(title, meta);
   info.append(avatar, copy);
   card.append(thumbnail, info);
 
   const activate = () => {
     const firstEpisode = anime.episodes.find((episode) => episode.title.trim() && episode.source.trim());
-    if (firstEpisode) showVideo(firstEpisode, anime);
+    if (firstEpisode) {
+      card.classList.add("is-opening");
+      showVideo(firstEpisode, anime, getCardTransitionName(anime));
+    }
   };
   card.addEventListener("click", activate);
   card.addEventListener("keydown", (event) => {
@@ -909,10 +1052,11 @@ const createCard = (anime) => {
   return card;
 };
 
-const renderGallery = () => {
+const renderGallery = ({ animate = false, startIndex = 0 } = {}) => {
   const searchInput = document.getElementById("searchInput");
   const grid = document.getElementById("videoGrid");
   const emptyState = document.getElementById("emptyState");
+  const loadMoreButton = document.getElementById("loadMoreButton");
   const query = searchInput.value.slice(0, 100).trim().toLocaleLowerCase("id");
   const filtered = readyVideos().filter((anime) => {
     const categoryMatch = viewingWatched || activeCategory === "Semua" || anime.category === activeCategory;
@@ -920,8 +1064,39 @@ const renderGallery = () => {
     const searchMatch = `${anime.title} ${anime.channel}`.toLocaleLowerCase("id").includes(query);
     return categoryMatch && watchedMatch && searchMatch;
   });
-  const visibleVideos = viewingWatched || query ? filtered : filtered.slice(0, 14);
+  const paginated = !viewingWatched && !query;
+  const sourceKey = paginated ? activeCategory : "other";
+  if (paginated && paginatedSourceKey !== sourceKey) {
+    resetPagination(filtered, sourceKey);
+  }
+  const visibleVideos = paginated
+    ? [...paginatedInitial, ...paginatedLoaded]
+    : filtered;
+  const galleryTitle = document.getElementById("galleryTitle");
+  galleryTitle.textContent = viewingWatched
+    ? "Terakhir Ditonton"
+    : query
+      ? "Hasil Pencarian"
+      : activeCategory === "Film"
+        ? "Film Pilihan"
+        : "Populer Minggu Ini";
+  renderHero(filtered);
   grid.replaceChildren(...visibleVideos.map((anime) => createCard(anime)));
+  if (animate) {
+    const cards = [...grid.querySelectorAll(".video-card")];
+    cards.forEach((card, index) => {
+      if (index < startIndex) return;
+      card.style.setProperty("--card-delay", `${(index - startIndex) * 55}ms`);
+      card.classList.add("card-enter");
+    });
+  }
+  const hasRemainingVideos = paginated && paginatedRemaining.length > 0;
+  loadMoreButton.hidden = !hasRemainingVideos;
+  loadMoreButton.disabled = false;
+  loadMoreButton.setAttribute(
+    "aria-label",
+    `Tampilkan ${Math.min(8, paginatedRemaining.length)} anime lagi. Saat ini ${visibleVideos.length} dari ${filtered.length}`
+  );
   emptyState.textContent = viewingWatched
     ? (visibleVideos.length ? "" : "Belum ada video yang ditonton.")
     : (readyVideos().length ? "Video tidak ditemukan." : "Belum ada video anime.");
@@ -939,7 +1114,11 @@ document.querySelectorAll("[data-category]").forEach((chip) => {
     animeSideLink.classList.add("selected");
     activeCategory = chip.dataset.category;
     document.querySelectorAll("[data-category]").forEach((item) => item.classList.toggle("active", item === chip));
-    renderGallery();
+    resetPagination(
+      readyVideos().filter((anime) => chip.dataset.category === "Semua" || anime.category === chip.dataset.category),
+      chip.dataset.category
+    );
+    renderGallery({ animate: true });
   });
 });
 
@@ -959,23 +1138,51 @@ document.getElementById("watchedLink").addEventListener("click", (event) => {
   watchVideo.pause();
   watchView.hidden = true;
   galleryView.hidden = false;
-  renderGallery();
+  paginatedSourceKey = "";
+  visibleVideoCount = 16;
+  renderGallery({ animate: true });
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
-document.getElementById("searchInput").addEventListener("input", renderGallery);
+document.getElementById("searchInput").addEventListener("input", () => {
+  paginatedSourceKey = "";
+  renderGallery();
+});
 document.getElementById("searchForm").addEventListener("submit", (event) => {
   event.preventDefault();
   renderGallery();
+});
+document.getElementById("loadMoreButton").addEventListener("click", () => {
+  if (!paginatedRemaining.length) return;
+  const loadMoreButton = document.getElementById("loadMoreButton");
+  loadMoreButton.disabled = true;
+  const previousVisibleCount = visibleVideoCount;
+  paginatedRemaining = shuffleItems(paginatedRemaining);
+  const nextBatch = paginatedRemaining.splice(0, 8);
+  paginatedLoaded.push(...nextBatch);
+  visibleVideoCount = paginatedInitial.length + paginatedLoaded.length;
+  renderGallery({ animate: true, startIndex: previousVisibleCount });
+  const cards = document.querySelectorAll(".video-card");
+  cards[visibleVideoCount - 8]?.scrollIntoView({ block: "nearest", behavior: "smooth" });
 });
 document.getElementById("backToGallery").addEventListener("click", () => {
   const watchVideo = document.getElementById("watchVideo");
   const watchView = document.getElementById("watchView");
   const galleryView = document.getElementById("galleryView");
-  watchVideo.pause();
-  watchView.hidden = true;
-  galleryView.hidden = false;
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (currentAnime) watchVideo.style.viewTransitionName = getCardTransitionName(currentAnime);
+  runViewTransition(() => {
+    watchVideo.pause();
+    watchView.hidden = true;
+    galleryView.hidden = false;
+    galleryView.classList.remove("view-enter");
+    void galleryView.offsetWidth;
+    galleryView.classList.add("view-enter");
+    visibleVideoCount = 16;
+    paginatedSourceKey = "";
+    paginatedLoaded = [];
+    renderGallery({ animate: true });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
 });
 
 document.getElementById("menuToggle").addEventListener("click", () => {
@@ -994,36 +1201,4 @@ document.addEventListener("click", (event) => {
   }
 });
 
-window.setTimeout(renderGallery, 450);
-
-document.addEventListener("click", (event) => {
-    const vfx = document.createElement("vfx");
-
-    vfx.src = "vfx.webp";
-
-    vfx.style.left = event.clientX + "px";
-    vfx.style.top = event.clientY + "px";
-
-    vfx.style.transform = "translate(-50%, -50%)";
-
-    document.body.appendChild(vfx);
-});
-
-document.addEventListener("click", function(event) {
-
-    const gambar = document.createElement("img");
-
-    gambar.src = "vfx.webp";
-
-    gambar.classList.add("click-effect");
-
-    gambar.style.left = event.clientX + "px";
-    gambar.style.top = event.clientY + "px";
-
-    document.body.appendChild(gambar);
-
-    setTimeout(function() {
-        gambar.remove();
-    }, 800);
-
-});
+window.setTimeout(() => renderGallery({ animate: true }), 450);
